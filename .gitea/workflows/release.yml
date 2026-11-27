@@ -44,7 +44,7 @@ jobs:
   release:
     needs: [lint, test]
     if: github.event_name == 'push'
-    uses: SleepyShoggoth/actions/.gitea/workflows/auto-release.yml@main
+    uses: SleepyShoggoth/actions/.gitea/workflows/auto-release.yml@stable
     secrets: inherit
 
   package:
